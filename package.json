@@ -1,0 +1,16 @@
+{
+  "name": "@e11community/package-permissions",
+  "version": "1.0.0",
+  "description": "Given the parent directory to a package's source, and with GITHUB_TOKEN envar set, add package permissions to GitHub Organization teams",
+  "repository": {
+    "type": "git",
+    "url": "git@e11.github.com:e11community/package-permissions.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "build/src/cli.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
